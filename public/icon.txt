@@ -1,0 +1,29 @@
+PWA ICONS PLACEHOLDER
+
+For production, replace these with actual PNG icons:
+
+1. Create icons at these sizes:
+   - icon-192x192.png (192x192 pixels)
+   - icon-512x512.png (512x512 pixels)
+
+2. Use a tool like:
+   - https://realfavicongenerator.net/
+   - https://www.pwabuilder.com/imageGenerator
+   - Photoshop/Figma/Canva
+
+3. Icon should represent your brand
+   Suggested design:
+   - Use your primary colors (pink/yellow gradient)
+   - Include your logo or brand symbol
+   - Keep it simple and recognizable
+   - Ensure good contrast
+
+4. Place the generated icons in this /public folder
+
+Current manifest.json references:
+- /icon-192x192.png
+- /icon-512x512.png
+
+Also recommended:
+- apple-touch-icon.png (180x180)
+- favicon.ico (32x32)
